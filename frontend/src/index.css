@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Style for the Riley Chat Agent Button */
+#riley-chat-button {
+  background: linear-gradient(to right, #00A3FF, #BF00FF) !important; /* Force override inline style */
+  color: white !important; /* Ensure text color is white */
+  /* Keep dimensions/shape/position from inline styles */
+  border: none !important;
+  cursor: pointer !important;
+  display: flex !important; /* Ensure icon is centered via inline */
+  align-items: center !important; /* Ensure icon is centered via inline */
+  justify-content: center !important; /* Ensure icon is centered via inline */
+  padding: 0px !important; /* Ensure no extra padding */
+  transition: opacity 0.2s ease-in-out !important;
+}
+
+#riley-chat-button svg {
+    margin: 0 !important; /* Ensure icon is centered */
+    stroke: white !important; /* Ensure SVG stroke is white */
+}
+
+#riley-chat-button:hover {
+  opacity: 0.9 !important;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-gray-100;
+  }
+
+  ::-webkit-scrollbar {
+    @apply w-2;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-700 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-600;
+  }
+}
+
+@layer components {
+  .gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-purple-600;
+  }
+
+  .card {
+    @apply bg-gray-900/50 backdrop-blur-lg border border-gray-800 rounded-xl p-6;
+  }
+}
+
+.animate-gradient {
+  background: linear-gradient(-45deg, #3b82f6, #8b5cf6, #06b6d4, #3b82f6);
+  background-size: 400% 400%;
+  animation: gradient 15s ease infinite;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
